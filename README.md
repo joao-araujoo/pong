@@ -4,7 +4,9 @@ Pong para dois jogadores feito em C# com Windows Forms, como trabalho prático d
 
 ## Como rodar
 
-Precisa de Windows e do .NET 8. Como o jogo usa Windows Forms, ele não roda no Linux nem no Mac.
+O jeito mais fácil é baixar o [`Executavel/Pong.exe`](Executavel/Pong.exe) e dar dois cliques. O .NET já vai junto dentro do arquivo, então não precisa instalar nada, só precisa ser Windows de 64 bits. Na primeira vez o Windows pode mostrar o aviso "O Windows protegeu o computador". Aí é só clicar em **Mais informações** e depois em **Executar assim mesmo**.
+
+Para abrir o código, precisa do .NET 8. Como o jogo usa Windows Forms, ele não roda no Linux nem no Mac.
 
 Pelo Visual Studio 2022:
 
